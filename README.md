@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Muhammad Hasib 👋
 
-<!--
-**hasib26851-netizen/hasib26851-netizen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical tools for Windows and create Bengali documentary and facts content.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 **Currently building:** a Wi-Fi Network Scanner for Windows to see connected devices on your own network and spot unfamiliar ones.
+- 🌱 **Learning:** ethical hacking, Wi-Fi security, and network traffic analysis with Wireshark in my own lab.
+- 🎬 **Creating:** short Bengali documentary videos on nature, history, and science.
+
+## Interests
+
+`Windows Utilities` · `Network Tools` · `Automation` · `Open Source` · `Content Creation`
+
+## Connect
+
+- TikTok: [@hasib.wals](https://www.tiktok.com/@hasib.wals)
+
+---
+
+*Building useful tools, one project at a time.*
