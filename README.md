@@ -4,7 +4,7 @@ I build practical tools for Windows and create Bengali documentary and facts con
 
 ## What I'm working on
 
-- 🔭 **Currently building:** a Wi-Fi Network Scanner for Windows to see connected devices on your own network and spot unfamiliar ones.
+- 🔭 **Currently building:** [Wi-Fi Network Scanner](https://github.com/hasib26851-netizen/wifi-network-scanner) for Windows to see connected devices on your own network and spot unfamiliar ones.
 - 🌱 **Learning:** ethical hacking, Wi-Fi security, and network traffic analysis with Wireshark in my own lab.
 - 🎬 **Creating:** short Bengali documentary videos on nature, history, and science.
 
